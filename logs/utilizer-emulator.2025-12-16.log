@@ -1,0 +1,48 @@
+2025-12-16 22:02:32.928 [main] INFO  c.e.utilizeremulator.UtilizerApp - Конфигурация загружена из /application.properties
+2025-12-16 22:02:32.933 [main] DEBUG c.e.utilizeremulator.UtilizerApp - Порт: 5000
+2025-12-16 22:02:32.934 [main] INFO  c.e.utilizeremulator.UtilizerApp - 🚀 Запуск эмулятора утилизатора...
+2025-12-16 22:02:32.934 [main] INFO  c.e.utilizeremulator.UtilizerApp - Версия: 1.0.0
+2025-12-16 22:02:32.987 [main] INFO  c.e.utilizeremulator.UtilizerApp - ✅ Эмулятор утилизатора успешно запущен на порту 5000
+2025-12-16 22:02:32.987 [main] INFO  c.e.utilizeremulator.UtilizerApp - 📡 Доступные эндпоинты:
+2025-12-16 22:02:32.987 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/health
+2025-12-16 22:02:32.987 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/health/detailed
+2025-12-16 22:02:32.987 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/capacity
+2025-12-16 22:02:32.988 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/start
+2025-12-16 22:02:32.988 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/status/:id
+2025-12-16 22:02:32.988 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/results/:id
+2025-12-16 22:02:32.988 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/approve/:id
+2025-12-16 22:02:32.988 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/reject/:id
+2025-12-16 22:02:44.105 [qtp216245970-45] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/Пром-Рециклинг/capacity от 127.0.0.1
+2025-12-16 22:02:44.116 [qtp216245970-45] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/Пром-Рециклинг/capacity - статус: 400
+2025-12-16 22:02:53.238 [qtp216245970-35] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/Мед-Утиль/capacity от 127.0.0.1
+2025-12-16 22:02:53.239 [qtp216245970-35] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/Мед-Утиль/capacity - статус: 400
+2025-12-16 22:03:12.555 [qtp216245970-41] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/health от 127.0.0.1
+2025-12-16 22:03:12.556 [qtp216245970-41] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/health - статус: 200
+2025-12-16 22:03:32.180 [qtp216245970-36] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/health от 127.0.0.1
+2025-12-16 22:03:32.181 [qtp216245970-36] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/health - статус: 200
+2025-12-16 22:19:31.916 [Thread-1] INFO  c.e.utilizeremulator.UtilizerApp - Завершение работы эмулятора утилизатора...
+2025-12-16 22:19:31.917 [Thread-1] INFO  c.e.utilizeremulator.UtilizerApp - Эмулятор остановлен
+2025-12-16 22:41:53.112 [main] INFO  c.e.utilizeremulator.UtilizerApp - Конфигурация загружена из /application.properties
+2025-12-16 22:41:53.113 [main] DEBUG c.e.utilizeremulator.UtilizerApp - Порт: 5000
+2025-12-16 22:41:53.113 [main] INFO  c.e.utilizeremulator.UtilizerApp - 🚀 Запуск эмулятора утилизатора...
+2025-12-16 22:41:53.114 [main] INFO  c.e.utilizeremulator.UtilizerApp - Версия: 1.0.0
+2025-12-16 22:41:53.167 [main] INFO  c.e.utilizeremulator.UtilizerApp - ✅ Эмулятор утилизатора успешно запущен на порту 5000
+2025-12-16 22:41:53.167 [main] INFO  c.e.utilizeremulator.UtilizerApp - 📡 Доступные эндпоинты:
+2025-12-16 22:41:53.168 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/health
+2025-12-16 22:41:53.168 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/health/detailed
+2025-12-16 22:41:53.168 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/capacity
+2025-12-16 22:41:53.168 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/start
+2025-12-16 22:41:53.169 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/status/:id
+2025-12-16 22:41:53.169 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/results/:id
+2025-12-16 22:41:53.169 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/approve/:id
+2025-12-16 22:41:53.169 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/reject/:id
+2025-12-16 22:44:07.972 [qtp1864681337-43] INFO  c.e.utilizeremulator.UtilizerApp - GET /health от 127.0.0.1
+2025-12-16 22:44:07.978 [qtp1864681337-43] INFO  c.e.utilizeremulator.UtilizerApp - GET /health - статус: 200
+2025-12-16 22:44:07.978 [qtp1864681337-43] WARN  c.e.utilizeremulator.UtilizerApp - Запрошен несуществующий путь: /health
+2025-12-16 22:44:07.988 [qtp1864681337-33] INFO  c.e.utilizeremulator.UtilizerApp - GET /utilizer/Ledetect/capacity от 127.0.0.1
+2025-12-16 22:44:07.990 [qtp1864681337-33] INFO  c.e.utilizeremulator.UtilizerApp - GET /utilizer/Ledetect/capacity - статус: 200
+2025-12-16 22:44:07.990 [qtp1864681337-33] WARN  c.e.utilizeremulator.UtilizerApp - Запрошен несуществующий путь: /utilizer/Ledetect/capacity
+2025-12-16 22:44:08.000 [qtp1864681337-39] INFO  c.e.utilizeremulator.UtilizerApp - POST /api/utilizer/Ledetect/start от 127.0.0.1
+2025-12-16 22:44:08.012 [qtp1864681337-39] INFO  c.e.utilizeremulator.UtilizerApp - POST /api/utilizer/Ledetect/start - статус: 400
+2025-12-16 23:58:42.482 [Thread-1] INFO  c.e.utilizeremulator.UtilizerApp - Завершение работы эмулятора утилизатора...
+2025-12-16 23:58:42.496 [Thread-1] INFO  c.e.utilizeremulator.UtilizerApp - Эмулятор остановлен

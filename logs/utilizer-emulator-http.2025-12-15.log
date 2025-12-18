@@ -1,0 +1,32 @@
+2025-12-15 00:16:04.159 | == Spark has ignited ...
+2025-12-15 00:16:04.159 | >> Listening on 0.0.0.0:5000
+2025-12-15 00:34:46.997 | The requested route [/favicon.ico] has not been mapped in Spark for Accept: [image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8]
+2025-12-15 00:34:50.407 | The requested route [/api/health/detailed] has not been mapped in Spark for Accept: [text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7]
+2025-12-15 00:34:52.009 | The requested route [/api/utilizer/:name/start] has not been mapped in Spark for Accept: [text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7]
+2025-12-15 00:34:55.393 | The requested route [/api/utilizer/:name/approve/:id] has not been mapped in Spark for Accept: [text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7]
+2025-12-15 00:34:56.032 | The requested route [/api/utilizer/:name/reject/:id] has not been mapped in Spark for Accept: [text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7]
+2025-12-15 00:51:58.477 | >>> Spark shutting down ...
+2025-12-15 00:52:00.337 | == Spark has ignited ...
+2025-12-15 00:52:00.337 | >> Listening on 0.0.0.0:5000
+2025-12-15 00:52:01.909 | == Spark has ignited ...
+2025-12-15 00:52:01.909 | >> Listening on 0.0.0.0:5000
+2025-12-15 00:52:01.960 | ignite failed
+java.io.IOException: Failed to bind to /0.0.0.0:5000
+	at org.eclipse.jetty.server.ServerConnector.openAcceptChannel(ServerConnector.java:349)
+	at org.eclipse.jetty.server.ServerConnector.open(ServerConnector.java:310)
+	at org.eclipse.jetty.server.AbstractNetworkConnector.doStart(AbstractNetworkConnector.java:80)
+	at org.eclipse.jetty.server.ServerConnector.doStart(ServerConnector.java:234)
+	at org.eclipse.jetty.util.component.AbstractLifeCycle.start(AbstractLifeCycle.java:73)
+	at org.eclipse.jetty.server.Server.doStart(Server.java:401)
+	at org.eclipse.jetty.util.component.AbstractLifeCycle.start(AbstractLifeCycle.java:73)
+	at spark.core@2.9.4/spark.embeddedserver.jetty.EmbeddedJettyServer.ignite(EmbeddedJettyServer.java:154)
+	at spark.core@2.9.4/spark.Service.lambda$init$2(Service.java:633)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:565)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+	at java.base/sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:89)
+	at org.eclipse.jetty.server.ServerConnector.openAcceptChannel(ServerConnector.java:344)
+	... 9 common frames omitted

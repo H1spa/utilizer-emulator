@@ -1,0 +1,69 @@
+2025-12-15 00:16:04.055 [main] INFO  c.e.utilizeremulator.UtilizerApp - Конфигурация загружена из /application.properties
+2025-12-15 00:16:04.058 [main] DEBUG c.e.utilizeremulator.UtilizerApp - Порт: 5000
+2025-12-15 00:16:04.058 [main] INFO  c.e.utilizeremulator.UtilizerApp - 🚀 Запуск эмулятора утилизатора...
+2025-12-15 00:16:04.059 [main] INFO  c.e.utilizeremulator.UtilizerApp - Версия: 1.0.0
+2025-12-15 00:16:04.118 [main] INFO  c.e.utilizeremulator.UtilizerApp - ✅ Эмулятор утилизатора успешно запущен на порту 5000
+2025-12-15 00:16:04.119 [main] INFO  c.e.utilizeremulator.UtilizerApp - 📡 Доступные эндпоинты:
+2025-12-15 00:16:04.119 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/health
+2025-12-15 00:16:04.119 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/health/detailed
+2025-12-15 00:16:04.120 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/capacity
+2025-12-15 00:16:04.120 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/start
+2025-12-15 00:16:04.120 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/status/:id
+2025-12-15 00:16:04.120 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/results/:id
+2025-12-15 00:16:04.120 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/approve/:id
+2025-12-15 00:16:04.120 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/reject/:id
+2025-12-15 00:34:46.884 [qtp412131959-42] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/health от [0:0:0:0:0:0:0:1]
+2025-12-15 00:34:46.899 [qtp412131959-42] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/health - статус: 200
+2025-12-15 00:34:46.996 [qtp412131959-33] INFO  c.e.utilizeremulator.UtilizerApp - GET /favicon.ico от [0:0:0:0:0:0:0:1]
+2025-12-15 00:34:46.997 [qtp412131959-33] INFO  c.e.utilizeremulator.UtilizerApp - GET /favicon.ico - статус: 200
+2025-12-15 00:34:46.997 [qtp412131959-33] WARN  c.e.utilizeremulator.UtilizerApp - Запрошен несуществующий путь: /favicon.ico
+2025-12-15 00:34:50.406 [qtp412131959-39] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/health/detailed от [0:0:0:0:0:0:0:1]
+2025-12-15 00:34:50.407 [qtp412131959-39] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/health/detailed - статус: 200
+2025-12-15 00:34:50.407 [qtp412131959-39] WARN  c.e.utilizeremulator.UtilizerApp - Запрошен несуществующий путь: /api/health/detailed
+2025-12-15 00:34:51.312 [qtp412131959-42] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/:name/capacity от [0:0:0:0:0:0:0:1]
+2025-12-15 00:34:51.314 [qtp412131959-42] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/:name/capacity - статус: 400
+2025-12-15 00:34:52.008 [qtp412131959-39] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/:name/start от [0:0:0:0:0:0:0:1]
+2025-12-15 00:34:52.009 [qtp412131959-39] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/:name/start - статус: 200
+2025-12-15 00:34:52.009 [qtp412131959-39] WARN  c.e.utilizeremulator.UtilizerApp - Запрошен несуществующий путь: /api/utilizer/:name/start
+2025-12-15 00:34:52.664 [qtp412131959-42] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/:name/status/:id от [0:0:0:0:0:0:0:1]
+2025-12-15 00:34:52.665 [qtp412131959-42] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/:name/status/:id - статус: 404
+2025-12-15 00:34:53.660 [qtp412131959-39] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/:name/results/:id от [0:0:0:0:0:0:0:1]
+2025-12-15 00:34:53.661 [qtp412131959-39] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/:name/results/:id - статус: 404
+2025-12-15 00:34:55.392 [qtp412131959-42] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/:name/approve/:id от [0:0:0:0:0:0:0:1]
+2025-12-15 00:34:55.392 [qtp412131959-42] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/:name/approve/:id - статус: 200
+2025-12-15 00:34:55.393 [qtp412131959-42] WARN  c.e.utilizeremulator.UtilizerApp - Запрошен несуществующий путь: /api/utilizer/:name/approve/:id
+2025-12-15 00:34:56.032 [qtp412131959-39] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/:name/reject/:id от [0:0:0:0:0:0:0:1]
+2025-12-15 00:34:56.032 [qtp412131959-39] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/:name/reject/:id - статус: 200
+2025-12-15 00:34:56.032 [qtp412131959-39] WARN  c.e.utilizeremulator.UtilizerApp - Запрошен несуществующий путь: /api/utilizer/:name/reject/:id
+2025-12-15 00:51:58.476 [Thread-1] INFO  c.e.utilizeremulator.UtilizerApp - Завершение работы эмулятора утилизатора...
+2025-12-15 00:51:58.477 [Thread-1] INFO  c.e.utilizeremulator.UtilizerApp - Эмулятор остановлен
+2025-12-15 00:52:00.245 [main] INFO  c.e.utilizeremulator.UtilizerApp - Конфигурация загружена из /application.properties
+2025-12-15 00:52:00.247 [main] DEBUG c.e.utilizeremulator.UtilizerApp - Порт: 5000
+2025-12-15 00:52:00.248 [main] INFO  c.e.utilizeremulator.UtilizerApp - 🚀 Запуск эмулятора утилизатора...
+2025-12-15 00:52:00.248 [main] INFO  c.e.utilizeremulator.UtilizerApp - Версия: 1.0.0
+2025-12-15 00:52:00.301 [main] INFO  c.e.utilizeremulator.UtilizerApp - ✅ Эмулятор утилизатора успешно запущен на порту 5000
+2025-12-15 00:52:00.301 [main] INFO  c.e.utilizeremulator.UtilizerApp - 📡 Доступные эндпоинты:
+2025-12-15 00:52:00.301 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/health
+2025-12-15 00:52:00.302 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/health/detailed
+2025-12-15 00:52:00.302 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/capacity
+2025-12-15 00:52:00.302 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/start
+2025-12-15 00:52:00.302 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/status/:id
+2025-12-15 00:52:00.302 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/results/:id
+2025-12-15 00:52:00.302 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/approve/:id
+2025-12-15 00:52:00.302 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/reject/:id
+2025-12-15 00:52:01.809 [main] INFO  c.e.utilizeremulator.UtilizerApp - Конфигурация загружена из /application.properties
+2025-12-15 00:52:01.811 [main] DEBUG c.e.utilizeremulator.UtilizerApp - Порт: 5000
+2025-12-15 00:52:01.811 [main] INFO  c.e.utilizeremulator.UtilizerApp - 🚀 Запуск эмулятора утилизатора...
+2025-12-15 00:52:01.811 [main] INFO  c.e.utilizeremulator.UtilizerApp - Версия: 1.0.0
+2025-12-15 00:52:01.865 [main] INFO  c.e.utilizeremulator.UtilizerApp - ✅ Эмулятор утилизатора успешно запущен на порту 5000
+2025-12-15 00:52:01.866 [main] INFO  c.e.utilizeremulator.UtilizerApp - 📡 Доступные эндпоинты:
+2025-12-15 00:52:01.866 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/health
+2025-12-15 00:52:01.866 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/health/detailed
+2025-12-15 00:52:01.866 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/capacity
+2025-12-15 00:52:01.866 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/start
+2025-12-15 00:52:01.867 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/status/:id
+2025-12-15 00:52:01.867 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/results/:id
+2025-12-15 00:52:01.867 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/approve/:id
+2025-12-15 00:52:01.867 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/reject/:id
+2025-12-15 00:52:01.963 [Thread-1] INFO  c.e.utilizeremulator.UtilizerApp - Завершение работы эмулятора утилизатора...
+2025-12-15 00:52:01.964 [Thread-1] INFO  c.e.utilizeremulator.UtilizerApp - Эмулятор остановлен

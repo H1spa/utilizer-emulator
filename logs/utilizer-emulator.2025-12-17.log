@@ -1,0 +1,36 @@
+2025-12-17 12:48:45.065 [main] INFO  c.e.utilizeremulator.UtilizerApp - Конфигурация загружена из /application.properties
+2025-12-17 12:48:45.071 [main] DEBUG c.e.utilizeremulator.UtilizerApp - Порт: 5000
+2025-12-17 12:48:45.072 [main] INFO  c.e.utilizeremulator.UtilizerApp - 🚀 Запуск эмулятора утилизатора...
+2025-12-17 12:48:45.072 [main] INFO  c.e.utilizeremulator.UtilizerApp - Версия: 1.0.0
+2025-12-17 12:48:45.128 [main] INFO  c.e.utilizeremulator.UtilizerApp - ✅ Эмулятор утилизатора успешно запущен на порту 5000
+2025-12-17 12:48:45.129 [main] INFO  c.e.utilizeremulator.UtilizerApp - 📡 Доступные эндпоинты:
+2025-12-17 12:48:45.129 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/health
+2025-12-17 12:48:45.129 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/health/detailed
+2025-12-17 12:48:45.129 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/capacity
+2025-12-17 12:48:45.129 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/start
+2025-12-17 12:48:45.129 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/status/:id
+2025-12-17 12:48:45.129 [main] INFO  c.e.utilizeremulator.UtilizerApp -    GET  http://localhost:5000/api/utilizer/:name/results/:id
+2025-12-17 12:48:45.130 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/approve/:id
+2025-12-17 12:48:45.130 [main] INFO  c.e.utilizeremulator.UtilizerApp -    POST http://localhost:5000/api/utilizer/:name/reject/:id
+2025-12-17 12:48:53.154 [qtp868136679-45] INFO  c.e.utilizeremulator.UtilizerApp - GET /health от 127.0.0.1
+2025-12-17 12:48:53.160 [qtp868136679-45] INFO  c.e.utilizeremulator.UtilizerApp - GET /health - статус: 200
+2025-12-17 12:48:53.160 [qtp868136679-45] WARN  c.e.utilizeremulator.UtilizerApp - Запрошен несуществующий путь: /health
+2025-12-17 12:48:53.173 [qtp868136679-35] INFO  c.e.utilizeremulator.UtilizerApp - GET /utilizer/Ledetect/capacity от 127.0.0.1
+2025-12-17 12:48:53.174 [qtp868136679-35] INFO  c.e.utilizeremulator.UtilizerApp - GET /utilizer/Ledetect/capacity - статус: 200
+2025-12-17 12:48:53.174 [qtp868136679-35] WARN  c.e.utilizeremulator.UtilizerApp - Запрошен несуществующий путь: /utilizer/Ledetect/capacity
+2025-12-17 12:48:53.185 [qtp868136679-41] INFO  c.e.utilizeremulator.UtilizerApp - POST /api/utilizer/Ledetect/start от 127.0.0.1
+2025-12-17 12:48:53.196 [qtp868136679-41] INFO  c.e.utilizeremulator.UtilizerApp - POST /api/utilizer/Ledetect/start - статус: 400
+2025-12-17 12:52:17.835 [qtp868136679-47] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/health от 127.0.0.1
+2025-12-17 12:52:17.836 [qtp868136679-47] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/health - статус: 200
+2025-12-17 12:52:17.846 [qtp868136679-36] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/Ledetect/capacity от 127.0.0.1
+2025-12-17 12:52:17.848 [qtp868136679-36] INFO  c.e.utilizeremulator.UtilizerApp - GET /api/utilizer/Ledetect/capacity - статус: 200
+2025-12-17 12:52:17.852 [qtp868136679-35] INFO  c.e.utilizeremulator.UtilizerApp - POST /api/utilizer/Ledetect/start от 127.0.0.1
+2025-12-17 12:52:17.853 [qtp868136679-35] INFO  c.e.utilizeremulator.UtilizerApp - POST /api/utilizer/Ledetect/start - статус: 400
+2025-12-17 12:54:47.059 [qtp868136679-49] INFO  c.e.utilizeremulator.UtilizerApp - GET /health от 127.0.0.1
+2025-12-17 12:54:47.059 [qtp868136679-49] INFO  c.e.utilizeremulator.UtilizerApp - GET /health - статус: 200
+2025-12-17 12:54:47.059 [qtp868136679-49] WARN  c.e.utilizeremulator.UtilizerApp - Запрошен несуществующий путь: /health
+2025-12-17 12:56:27.783 [Thread-1] INFO  c.e.utilizeremulator.UtilizerApp - Завершение работы эмулятора утилизатора...
+2025-12-17 12:56:27.783 [Thread-1] INFO  c.e.utilizeremulator.UtilizerApp - Эмулятор остановлен
+2025-12-17 23:25:12.514 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Ledetect
+2025-12-17 23:25:12.516 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Biorad
+2025-12-17 23:25:12.516 [main] INFO  c.e.u.servises.UtilizeService - Восстановление состояния после перезапуска...

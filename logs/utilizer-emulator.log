@@ -1,0 +1,43 @@
+2025-12-18 10:30:43.570 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Ledetect
+2025-12-18 10:30:43.574 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Biorad
+2025-12-18 10:30:43.574 [main] INFO  c.e.u.servises.UtilizeService - Восстановление состояния после перезапуска...
+2025-12-18 11:25:49.215 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Ledetect
+2025-12-18 11:25:49.216 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Biorad
+2025-12-18 11:25:49.216 [main] INFO  c.e.u.servises.UtilizeService - Восстановление состояния после перезапуска...
+2025-12-18 11:33:31.108 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Эко-Сервис
+2025-12-18 11:33:31.110 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Мед-Утиль
+2025-12-18 11:33:31.110 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Пром-Рециклинг
+2025-12-18 11:33:31.110 [main] INFO  c.e.u.servises.UtilizeService - Восстановление состояния после перезапуска...
+2025-12-18 11:53:37.958 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Эко-Сервис
+2025-12-18 11:53:37.959 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Мед-Утиль
+2025-12-18 11:53:37.959 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Пром-Рециклинг
+2025-12-18 11:53:37.959 [main] INFO  c.e.u.servises.UtilizeService - Восстановление состояния после перезапуска...
+2025-12-18 11:56:14.359 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Эко-Сервис
+2025-12-18 11:56:14.360 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Мед-Утиль
+2025-12-18 11:56:14.361 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Пром-Рециклинг
+2025-12-18 11:56:14.361 [main] INFO  c.e.u.servises.UtilizeService - Восстановление состояния после перезапуска...
+2025-12-18 12:08:21.089 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Эко-Сервис
+2025-12-18 12:08:21.090 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Мед-Утиль
+2025-12-18 12:08:21.090 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Пром-Рециклинг
+2025-12-18 12:08:21.090 [main] INFO  c.e.u.servises.UtilizeService - Восстановление состояния после перезапуска...
+2025-12-18 12:09:01.209 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Эко-Сервис
+2025-12-18 12:09:01.211 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Мед-Утиль
+2025-12-18 12:09:01.211 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Пром-Рециклинг
+2025-12-18 12:09:01.211 [main] INFO  c.e.u.servises.UtilizeService - Восстановление состояния после перезапуска...
+2025-12-18 12:09:21.048 [qtp1198975210-44] INFO  c.e.u.servises.UtilizeService - Запуск процесса утилизации для утилизатора: Мед-Утиль, услуга: 258
+2025-12-18 12:09:46.630 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Эко-Сервис
+2025-12-18 12:09:46.631 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Мед-Утиль
+2025-12-18 12:09:46.631 [main] INFO  c.e.u.servises.UtilizeService - Инициализирован утилизатор: Пром-Рециклинг
+2025-12-18 12:09:46.631 [main] INFO  c.e.u.servises.UtilizeService - Восстановление состояния после перезапуска...
+2025-12-18 12:28:15.483 [qtp1198975210-36] INFO  c.e.u.servises.UtilizeService - Запуск процесса утилизации для утилизатора: Мед-Утиль, услуга: 548
+2025-12-18 12:28:36.388 [qtp1198975210-44] INFO  c.e.u.servises.UtilizeService - Запуск процесса утилизации для утилизатора: Мед-Утиль, услуга: 258
+2025-12-18 12:28:48.581 [pool-2-thread-1] INFO  c.e.u.servises.UtilizeService - Процесс сохранен в базе данных: 77080497-3b73-4760-96b9-3842f8c64733
+2025-12-18 12:28:48.581 [pool-2-thread-1] INFO  c.e.u.servises.UtilizeService - Процесс завершен: 77080497-3b73-4760-96b9-3842f8c64733, утилизатор: Мед-Утиль, услуга: 548
+2025-12-18 12:29:10.580 [pool-2-thread-2] INFO  c.e.u.servises.UtilizeService - Процесс сохранен в базе данных: 5c61f81e-2e44-49d3-86b9-945c259fde01
+2025-12-18 12:29:10.580 [pool-2-thread-2] INFO  c.e.u.servises.UtilizeService - Процесс завершен: 5c61f81e-2e44-49d3-86b9-945c259fde01, утилизатор: Мед-Утиль, услуга: 258
+2025-12-18 13:02:04.184 [qtp1198975210-75] INFO  c.e.u.servises.UtilizeService - Запуск процесса утилизации для утилизатора: Мед-Утиль, услуга: 619
+2025-12-18 13:02:40.841 [qtp1198975210-37] INFO  c.e.u.servises.UtilizeService - Запуск процесса утилизации для утилизатора: Мед-Утиль, услуга: 548
+2025-12-18 13:02:42.775 [pool-2-thread-3] INFO  c.e.u.servises.UtilizeService - Процесс сохранен в базе данных: 95970851-4021-427b-a5d6-a1e6d1b65e71
+2025-12-18 13:02:42.775 [pool-2-thread-3] INFO  c.e.u.servises.UtilizeService - Процесс завершен: 95970851-4021-427b-a5d6-a1e6d1b65e71, утилизатор: Мед-Утиль, услуга: 619
+2025-12-18 13:03:08.417 [pool-2-thread-4] INFO  c.e.u.servises.UtilizeService - Процесс сохранен в базе данных: d7ee505a-21fc-49a8-99e9-ffa602a80fbd
+2025-12-18 13:03:08.417 [pool-2-thread-4] INFO  c.e.u.servises.UtilizeService - Процесс завершен: d7ee505a-21fc-49a8-99e9-ffa602a80fbd, утилизатор: Мед-Утиль, услуга: 548
